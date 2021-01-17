@@ -28,4 +28,5 @@ Executing a development branch is best done using the test-server aka backend by
 ### Developing Add-Ons
 There is not much to say about that except that you can clone Add-Ons directly to the ESO Addon folder and you can see the changes live.
 
-Also use [ReloadUiButton](https://www.esoui.com/downloads/info1474-ReloadUiButton.html) to quickle make changes happen, * [DebugLogViewer](https://www.esoui.com/downloads/info2389-DebugLogViewer.html) helps with finding bugs [LibDebugLogger](https://www.esoui.com/downloads/info2275-LibDebugLogger.html) for "printf debugging" and [DebugLogViewer](https://www.esoui.com/downloads/info2389-DebugLogViewer.html) to show thes debug messages.
+Also use [ReloadUiButton](https://www.esoui.com/downloads/info1474-ReloadUiButton.html) to quickle make changes happen.
+[DebugLogViewer](https://www.esoui.com/downloads/info2389-DebugLogViewer.html) helps with finding bugs [LibDebugLogger](https://www.esoui.com/downloads/info2275-LibDebugLogger.html) for "printf debugging" and [DebugLogViewer](https://www.esoui.com/downloads/info2389-DebugLogViewer.html) to show thes debug messages.
