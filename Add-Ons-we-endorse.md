@@ -6,7 +6,7 @@
 * For ease of implementation we might leverage [FishermansFriend](https://github.com/fishyboteso/FishermansFriend) by Zention
 
 ### Additional useful Add-Ons
-* [FishermansFriend](https://github.com/fishyboteso/FishermansFriend) automatically equips lure
+* [FishermansFriend](https://www.esoui.com/downloads/info2904.html) automatically equips lure
 * [Harvest Map](https://www.esoui.com/downloads/info57-HarvestMap.html) gives directions to fishing holes (and other loot)
 * [Votan's Fish Fillet](https://www.esoui.com/downloads/info958-VotansFishFillet.html) automatically fillets all your fish
 * [Votan's Fisherman](https://www.esoui.com/downloads/info918-VotansFisherman.html) tracks the catched fish at a fishing hole
