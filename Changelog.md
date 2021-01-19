@@ -1,0 +1,79 @@
+### 0.4.3
+* added fish hooking random delay option
+* added auto loot option with looting button option
+
+***
+
+### 0.3.14
+* Added option to create normal shortcut along with anti ghosting shortcut
+* fixed issue where bot installs addons in the incorrect location if using onedrive
+* fixed issue where the bot crouches/opens inventory, thanks to @faranel for testing
+
+### 0.3.13
+* now creates shortcut which prevents input ghosting, thanks to @𝔅𝔬𝔟
+* an option in config to play sound when fishing hole depletes (as requested
+
+
+### 0.3.12
+* tweaked hotkey feature to fix ghosting (not sure if it'll work for everyone)
+* fixed discord bot, now notification feature should work as before
+
+### 0.3.11
+* fixed restart bug; random window disapears when restart option is used (reported by @Ironut)
+* removed troubleshoot option from options
+
+### 0.3.10
+* fixed input ghosting in full auto (reported by @bolagna)
+* fixed auto update
+
+### 0.3.9
+* fixed input ghosting (reported by @Charlemagne)
+### 0.3.8
+Full-Auto Fisher
+* fixed FooAddon Addon not found, installing it... bug (reported by @bolagna)
+* created move to target, now you can set target location and the bot will move to it on command (works best in first person mode)
+### 0.3.7
+GUI
+* Removed Log Dump from Debug menu
+* created config gui for full auto
+* enable "Debug > Keep Console" to unhide full auto
+* now disables other options when engine is running
+* keyboard button to pause play, now bot can be paused and played using f9
+
+Semi Fisher
+* starting ai fix, sometime bot doesnt start
+* minimize bug fix, when minimized gui goes out of sync
+* now shows running as admin message
+* better error message, now tells to check #read-me-first instead
+
+Full-Auto Fisher
+* now requires config to run
+* installs addon for full auto
+
+***
+
+### 0.3.5
+* reworked ui for multiple bot engine support, this is the first step towards full auto :slight_smile: basically later on u will be able to choose * which bot engine u want to use before pressing the start button
+* logs before starting update, before it felt weird that the bot restarts for no reason, now it'll give a message before updating
+* removed collect-r config, with the help of @Jan we figured out that u can simply turn on auto loot from in game settings, so I'm removing that option from the bot
+
+### 0.3.4
+* removed tkhtmlview from deps which cuzed install errors
+### 0.3.3
+* reworked notification to use discord
+### 0.3.2
+* code cleanup
+
+### 0.3.1
+* BUG FIX: doesnt throw the stick back wehn action key is used
+
+### 0.3.0
+* documentation
+* add eula
+* Troubleshooting Guide
+* Notification via Web for platform independence
+
+### 0.2.0
+* GUI for easy configuration
+* change action key option | requested by - pMens-DC
+* packaging for easy install
