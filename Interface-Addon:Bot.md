@@ -16,7 +16,7 @@
   3. Camera Direction
   4. Chalutier State
 * ProvChalutiers state machine is still underlaying but extended with additional states.
-* Since QR Code allows plaintext en-/decoding we are able to unify the [values](https://github.com/fishyboteso/FishyQR/blob/9c7fbb540c0254d43b82394e06e28ea114fc7d8f/Chalutier.lua#L1-L10) for all states:
+* Since QR Code allows plaintext en-/decoding we are able to unify the [values](https://github.com/fishyboteso/FishyQR/blob/9c7fbb540c0254d43b82394e06e28ea114fc7d8f/Chalutier.lua#L1-L10) for all states between fishy and the addon:
   * `FishyCha_STATE_IDLE      = 0`
   * `FishyCha_STATE_LOOKAWAY  = 1`
   * `FishyCha_STATE_LOOKING   = 2`
