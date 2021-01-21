@@ -20,15 +20,22 @@ Instead look somewhere else before starting fishy engine.
 
 ***
 
-4. You want to install something with pip but it says `SyntaxError: invalid Syntax`? You are in python console.
+4. Fishy is most robust in windowed (fullscreen) mode. Setup both your game and fishy to it if you get an error popup.
+![fullscreen](https://user-images.githubusercontent.com/1882648/105420141-23031900-5c40-11eb-83e3-83b07454e51d.png)
+![fishy_config](https://user-images.githubusercontent.com/1882648/105420447-ac1a5000-5c40-11eb-9ff3-8771f18bbc5e.png)
+
+
+***
+
+5. You want to install something with pip but it says `SyntaxError: invalid Syntax`? You are in python console.
 Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powershell` and run your command there.
 
 ![powershell](https://user-images.githubusercontent.com/1882648/104855055-c4b9fb80-590a-11eb-8f84-49593df3026b.png)
 
 ***
 
-5. Fishy suddenly became slow for no obvious reason and reinstalling does not work? Delete the config file (by default in `C:\Users\<User>\Documents\fishy_config.json`).
+6. Fishy suddenly became slow for no obvious reason and reinstalling does not work? Delete the config file (by default in `C:\Users\<User>\Documents\fishy_config.json`).
 
 ***
 
-6. Fishy froze and you closed the window but it seems to still draw performance? Maybe there is a rogue subprocess still alive. Kill all python processes from taskmanager. This is a known issue, but takes us more time to fix properly.
+7. Fishy froze and you closed the window but it seems to still draw performance? Maybe there is a rogue subprocess still alive. Kill all python processes from taskmanager. This is a known issue, but takes us more time to fix properly.
