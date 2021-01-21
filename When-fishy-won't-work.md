@@ -22,8 +22,7 @@ Instead look somewhere else before starting fishy engine.
 
 4. Fishy is most robust in windowed (fullscreen) mode. Setup both your game and fishy to it if you get an error popup.
 ![fullscreen](https://user-images.githubusercontent.com/1882648/105420532-cfdd9600-5c40-11eb-976b-9eb20cd849d6.png)
-![fishy_config](https://user-images.githubusercontent.com/1882648/105420447-ac1a5000-5c40-11eb-9ff3-8771f18bbc5e.png)
-
+![fishy_config](https://user-images.githubusercontent.com/1882648/105420803-4c707480-5c41-11eb-8bf2-194356492f44.png)
 
 ***
 
