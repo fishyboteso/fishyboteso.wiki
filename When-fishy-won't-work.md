@@ -41,6 +41,6 @@ Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powersh
 
 ***
 
-8. There is a white blob above the fishy icon? Harvest map uses an old library with a bug (see picture), I hope they fix that soon. Until then you can reload your user interface by writing: '/reloadui' to the game chat. In most cases it disappears; sometimes you have to reload more than once.
+8. There is a white blob above the fishy icon? Harvest map uses an old library with a bug (see picture), I hope they fix that soon. Until then you can reload your user interface by writing: `/reloadui` to the game chat. In most cases it disappears; sometimes you have to reload more than once.
 
 ![grafik](https://user-images.githubusercontent.com/1882648/105896614-531f3300-6017-11eb-92f7-e85de2fbd7f6.png)
