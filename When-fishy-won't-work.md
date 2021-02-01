@@ -10,6 +10,7 @@ Else fishy can not know the fishing state and won't work. Move it a little close
 
 2. If the F9-hotkey to start fishy engine does not work, you probably started fishy before ESO. Start ESO first or
 restart fishy by following Debug > Restart from the top menu.
+If f9 is pressed with fishy reading the hotkey, it will always ring a bell. No audio bell -> f9 is not working.
 
 ![restart](https://user-images.githubusercontent.com/1882648/104854878-81ab5880-5909-11eb-8444-75515ef68e60.png)
 
