@@ -27,10 +27,7 @@ Instead look somewhere else before starting fishy engine.
 
 ***
 
-5. You want to install something with pip but it says `SyntaxError: invalid Syntax`? You are in python console.
-Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powershell` and run your command there.
-
-![powershell](https://user-images.githubusercontent.com/1882648/104855055-c4b9fb80-590a-11eb-8f84-49593df3026b.png)
+5. You have been logged into discord notifications **and** fishy will not start fishing, repeatedly prints "Hole depleted", "Fishing interrupted" and/or gives an error popup to have a look at #read-me-first? Try to logout, restart fishy and login again.
 
 ***
 
@@ -45,3 +42,10 @@ Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powersh
 8. There is a white blob above the fishy icon? LibMainMenu - used by addons like Harvest Map or pChat - has a bug (see picture), I hope they fix that soon. Until then you can reload your user interface by writing: `/reloadui` to the game chat. In most cases it disappears; sometimes you have to reload more than once.
 
 ![grafik](https://user-images.githubusercontent.com/1882648/105896614-531f3300-6017-11eb-92f7-e85de2fbd7f6.png)
+
+***
+
+9. You want to install something with pip but it says `SyntaxError: invalid Syntax`? You are in python console.
+Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powershell` and run your command there.
+
+![powershell](https://user-images.githubusercontent.com/1882648/104855055-c4b9fb80-590a-11eb-8f84-49593df3026b.png)
