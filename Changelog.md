@@ -1,3 +1,10 @@
+### 0.4.4
+* disallow numpy version 1.19.4
+* remove fooaddon from code
+* harden discord uid read
+* use apiversion for client-server interaction
+* add update dialog for outdated versions
+
 ### 0.4.3
 * added fish hooking random delay option
 * added auto loot option with looting button option
