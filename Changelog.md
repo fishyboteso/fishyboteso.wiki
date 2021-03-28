@@ -1,3 +1,18 @@
+### 0.4.5
+
+* functions to check, add and remove Add-Ons from ESO Addonfolder
+* remove FooAddon, ProvisionsChalutier and adds Chalutier Add-On automatically
+* change color detection to full rgb
+* change state detection and add all new states from Chalutier Add-On
+* Chalutier Add-On fixes a bug notifying hole-depleted after every fish
+* Notification checkbox fixed
+* New Discord Notifications for states: fighting, dead, no bait equipped and inventory full
+* remove "didn't start"-popup
+* move uid generation to backend
+* improve appearance of update-popup
+* sort config.json
+* fix is_subbed now call without uid
+
 ### 0.4.4
 * disallow numpy version 1.19.4
 * remove fooaddon from code
