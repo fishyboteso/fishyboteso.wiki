@@ -1,5 +1,5 @@
 ### Add-Ons needed for fishy
-* Currently only [Provisions Chalutier](https://www.esoui.com/downloads/info2203-ProvisionsChalutierFishing.html) is needed for fishy
+* Currently only [Chalutier](https://www.esoui.com/downloads/info2934-Chalutier.html) is needed for fishy
 
 ### Add-Ons pending
 * With fullauto beta we will likely switch to [FishyQR](https://github.com/fishyboteso/FishyQR)
