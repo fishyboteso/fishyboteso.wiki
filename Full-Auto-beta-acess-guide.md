@@ -1,5 +1,3 @@
-# Full Auto beta-access guide
-
 ## Full auto beta is here!!!
 
 First, make sure that semi fisher is working perfectly for you, full auto uses semi fisher for the actual fishing part.
