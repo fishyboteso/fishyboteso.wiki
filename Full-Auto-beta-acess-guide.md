@@ -36,5 +36,6 @@ Now that all that crap is done, You just have to go into config (gear icon next 
 
 ### DO NOT PANIC
 
-When using player, if you try to use your computer without following the above steps, it'll feel like your mouse is moving on its own.
-If that happens, just press CTRL+SHIFT+ESC to open task manager, and end the python/fishy processes. That way fishy will be forced to close and it'll stop operating ur mouse/keyboard.
+When using player, if you try to use your computer without following the above steps, it'll feel like your mouse is moving on its own. If that happens, just press CTRL+SHIFT+ESC to open task manager, and end the python/fishy processes. That way fishy will be forced to close and it'll stop operating ur mouse/keyboard.
+
+Also, full auto only works best in first-person mode, I haven't tested it in 3rd person, so I am not sure if it'll work.
