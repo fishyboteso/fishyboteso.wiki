@@ -29,7 +29,7 @@ To start recording, start the bot engine, then press the RIGHT key, then start m
 
 ### 4. Player
 
-Now, you just have to go into config (gear icon next to start button) select the .fishy file. Start the engine, go near to where you started recording the path, and then hit the RIGHT key. The bot will automatically start moving around looking for holes, and fishing if it finds one. If you want to stop the bot hit the RIGHT key again, let it finish the action the bot is doing, then press f9 to stop the engine.
+Now, you just have to go into config (gear icon next to start button) select the <yourpath>.fishy file. Start the engine, go near to where you started recording the path, and then hit the RIGHT key. The bot will automatically start moving around looking for holes, and fishing if it finds one. If you want to stop the bot hit the RIGHT key again, let it finish the action the bot is doing, then press f9 to stop the engine.
 
 
 ### DO NOT PANIC
