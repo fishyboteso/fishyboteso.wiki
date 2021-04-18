@@ -27,7 +27,7 @@ Now that calibration is done, you can go into the Test option, to make sure ever
 
 For the full auto to move from one hole to the next on its own, you will need to record the path yourself. (But don't worry those data files are shareable, so if your friend has recorded a path already, you can use it too)
 
-To start recording, Start the bot engine, then press the RIGHT key, then start moving, and when you look over a fishing hole press the LMB key to record the fishing hole. You only have to record the path one way, the bot will automatically loop when you play the path. Once you are done with recording hit the LEFT key again to stop the recording. A popup will open asking you where to save the recording, just give it a directory and press enter. It'll generate a .fishy which you'll use to replay the path.
+To start recording, start the bot engine, then press the RIGHT key, then start moving, and when you look over a fishing hole press the LMB key to record the fishing hole. You only have to record the path one way, the bot will automatically loop when you play the path. Once you are done with recording hit the LEFT key again to stop the recording. A popup will open asking you where to save the recording, just give it a directory and press enter. It'll generate a .fishy which you'll use to replay the path.
 
 ### 4. Player
 
