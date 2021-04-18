@@ -1,8 +1,9 @@
 ### Add-Ons needed for fishy
 * Currently only [Chalutier](https://www.esoui.com/downloads/info2934-Chalutier.html) is needed for fishy
+* With fullauto beta we also use [FishyQR](https://github.com/fishyboteso/FishyQR)
+Those Add-Ons are installed automatically by fishy.
 
 ### Add-Ons pending
-* With fullauto beta we will likely switch to [FishyQR](https://github.com/fishyboteso/FishyQR)
 * For ease of implementation we might leverage [FishermansFriend](https://github.com/fishyboteso/FishermansFriend) by Zention
 
 ### Additional useful Add-Ons
