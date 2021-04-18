@@ -6,7 +6,7 @@ If you have logged in via discord in Fishy client, you would be able to select F
 
 Once you have selected that, press start to start the engine. before the engine starts it will install required addons, after which it'll shut down again saying FishyQR not found. After that you can, run '/reloadui' command in the game to reload the addons.
 
-After u see the FishyQR addon, start the bot engine, there  you will be greeted with 3 options
+After u see the FishyQR addon, start the bot engine, there  you will be greeted with the following options:
 
 1. Calibration
 2. Test
