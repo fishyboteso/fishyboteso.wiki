@@ -16,7 +16,7 @@ If f9 is pressed with fishy reading the hotkey, it will always ring a bell. No a
 
 ***
 
-3. Sometimes, when looking directly at a fishing hole, the fishy engine won't start fishing and give an error popup.
+3. Sometimes, when looking directly at a fishing hole, the fishy engine won't start fishing and print an error.
 Instead look somewhere else before starting fishy engine.
 
 ***
