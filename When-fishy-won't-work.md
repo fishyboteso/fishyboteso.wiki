@@ -43,3 +43,8 @@ Instead look somewhere else before starting fishy engine.
 Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powershell` and run your command there.
 
 ![powershell](https://user-images.githubusercontent.com/1882648/104855055-c4b9fb80-590a-11eb-8f84-49593df3026b.png)
+
+***
+
+9. If fishy is not working all the time, or some states do not work, or fishy is stopping after the first fish, reset the Chalutier Add-On to defaults.
+![Untitled](https://user-images.githubusercontent.com/1882648/116576484-e403f400-a90f-11eb-9b1b-6e5057a9fe50.png)
