@@ -1,3 +1,22 @@
+### 0.4.9
+
+* fix not sending data when fishing intertupted
+
+***
+
+### 0.4.7
+
+* fix checkpixelval error
+* make call_in_thread queue fifo
+* always enable auto_loot
+* sleep before and after auto_loot not needed anymore
+* read gps from fishyqr
+* add fullauto feature
+
+### 0.4.6
+
+* fix not sending hole depleted data when not logged in
+
 ### 0.4.5
 
 * functions to check, add and remove Add-Ons from ESO Addonfolder
