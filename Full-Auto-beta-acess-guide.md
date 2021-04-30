@@ -15,7 +15,7 @@ After u see the FishyQR addon, start the bot engine, there  you will be greeted 
 
 ### 1. Calibration:
 
-Before you can do anything, you need to calibrate the bot. for that just go to some open area, then press UP key the bot will move around and calculate some configuration which it'll use to operate.
+Before you can do anything, you need to calibrate the bot. for that just go to some open area, then press UP key the bot will move around and calculate some configuration which it'll use to operate. If you run into a wall or an NPC you have to calibrate again, find an open space with no obstruction in front of you.
 
 ### 2. Test (optional)
 
@@ -30,7 +30,6 @@ To start recording, start the bot engine, then press the RIGHT key, then start m
 ### 4. Player
 
 Now, you just have to go into config (gear icon next to start button) select the &lt;yourpath&gt;.fishy file. Start the engine, go near to where you started recording the path, and then hit the RIGHT key. The bot will automatically start moving around looking for holes, and fishing if it finds one. If you want to stop the bot hit the RIGHT key again, let it finish the action the bot is doing, then press f9 to stop the engine.
-
 
 ### DO NOT PANIC
 
