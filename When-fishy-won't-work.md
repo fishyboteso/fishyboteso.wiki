@@ -1,6 +1,30 @@
-1. The Chalutier Add-On has a gap to the game window border.
-The Add-On is used to determine the fishing states.
-It needs to be exactly at the top-left-pixel of the game window, so that fishy can read the color of the bar above the icon.
+0. If you see two fishy icons, remove or disable **Prov'sChalutier**. It was installed by earlier fishy versions, but is now substituted by **Chalutier**.
+
+![provchalutier](https://user-images.githubusercontent.com/1882648/116826292-9992a980-ab93-11eb-9732-245f0cdeb55c.jpg)
+
+***
+
+1. Make sure Chalutier AddOn is installed (fishy does it  for you after first start) and make sure the AddOn is enabled in the game.  
+The Add-On is used to determine the fishing states. Fishy uses the top colored bar for state detection.
+- You can also Install Chalutier with minion.
+- Make sure nothing is overlapping the Chalutier AddOn.
+
+***
+
+2. Try running the bot as admin.
+- Either right click the Shortcut and select "Run as administrator"
+- Or right click the windows logo in your task bar and select Windows PowerShell (Admin) and execute `python -m fishy`
+
+***
+
+3. Lost your fishy shortcut?
+- Either run fishy from powershell (see 2) and after the bot started go into "File > Create Shortcut" to create another shortcut.
+- Or create a new shortcut (right click -> new -> Shortcut), then enter `python -m fishy` as location and on next page `fishy` as name.
+
+***
+
+4. The Chalutier Add-On has a gap to the game window border.
+The AddOn needs to be exactly at the top-left-pixel of the game window, so that fishy can read the color of the bar above the icon.
 Else fishy can not know the fishing state and won't work. Move it a little closer to the border.
 
 ![notcorrect](https://user-images.githubusercontent.com/1882648/104854786-047fe380-5909-11eb-83a5-34fc4d8b3381.jpg)
@@ -8,7 +32,7 @@ Else fishy can not know the fishing state and won't work. Move it a little close
 
 ***
 
-2. If the F9-hotkey to start fishy engine does not work, you probably started fishy before ESO. Start ESO first or
+5. If the F9-hotkey to start fishy engine does not work, you probably started fishy before ESO. Start ESO first or
 restart fishy by following Debug > Restart from the top menu.
 If f9 is pressed with fishy reading the hotkey, it will always ring a bell. No audio bell -> f9 is not working.
 
@@ -16,35 +40,37 @@ If f9 is pressed with fishy reading the hotkey, it will always ring a bell. No a
 
 ***
 
-3. Sometimes, when looking directly at a fishing hole, the fishy engine won't start fishing and print an error.
+6. Sometimes, when looking directly at a fishing hole, the fishy engine won't start fishing and print an error.
 Instead look somewhere else before starting fishy engine.
 
 ***
 
-4. Fishy is most robust in windowed (fullscreen) mode. Setup both your game and fishy to it if you get an error popup.
+7. Fishy is most robust in windowed (fullscreen) mode. Setup both your game and fishy to it if you get an error popup.
+
 ![fullscreen](https://user-images.githubusercontent.com/1882648/105420532-cfdd9600-5c40-11eb-976b-9eb20cd849d6.png)
 ![fishy_config](https://user-images.githubusercontent.com/1882648/105420803-4c707480-5c41-11eb-8bf2-194356492f44.png)
 
 ***
 
-5. You have been logged into discord notifications **and** fishy will not start fishing, repeatedly prints "Hole depleted", "Fishing interrupted" and/or gives an error popup to have a look at #read-me-first? Try to logout, restart fishy and login again.
+8. You have been logged into discord notifications **and** fishy will not start fishing, repeatedly prints "Hole depleted", "Fishing interrupted" and/or gives an error popup to have a look at #read-me-first? Try to logout, restart fishy and login again.
 
 ***
 
-6. Fishy suddenly became slow for no obvious reason and reinstalling does not work? Delete the config file (by default in `C:\Users\<User>\Documents\fishy_config.json`).
+9. Fishy suddenly became slow for no obvious reason and reinstalling does not work? Delete the config file (by default in `C:\Users\<User>\Documents\fishy_config.json`).
 
 ***
 
-7. Fishy froze and you closed the window but it seems to still draw performance? Maybe there is a rogue subprocess still alive. Kill all python processes from taskmanager. This is a known issue, but takes us more time to fix properly.
+10. Fishy froze and you closed the window but it seems to still draw performance? Maybe there is a rogue subprocess still alive. Kill all python processes from taskmanager. This is a known issue, but takes us more time to fix properly.
 
 ***
 
-8. You want to install something with pip but it says `SyntaxError: invalid Syntax`? You are in python console.
+11. If fishy is not working sometimes, or some states do not work, or fishy is stopping after the first fish, reset the Chalutier Add-On to defaults.
+
+![Untitled](https://user-images.githubusercontent.com/1882648/116576484-e403f400-a90f-11eb-9b1b-6e5057a9fe50.png)
+
+***
+
+12. You want to install something with pip but it says `SyntaxError: invalid Syntax`? You are in python console.
 Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powershell` and run your command there.
 
 ![powershell](https://user-images.githubusercontent.com/1882648/104855055-c4b9fb80-590a-11eb-8f84-49593df3026b.png)
-
-***
-
-9. If fishy is not working all the time, or some states do not work, or fishy is stopping after the first fish, reset the Chalutier Add-On to defaults.
-![Untitled](https://user-images.githubusercontent.com/1882648/116576484-e403f400-a90f-11eb-9b1b-6e5057a9fe50.png)
