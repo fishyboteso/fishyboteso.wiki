@@ -4,6 +4,10 @@ First, make sure that semi fisher is working perfectly for you, full auto uses s
 
 If you have logged in via discord in Fishy client, you would be able to select Full Auto in the engine selection option. 
 
+### Note:
+- Full auto works best in the first-person mode. So better change the perspective if you are using 3rd person mode.
+- It's better if you keep the game in windows mode and keep the fishy GUI visible so that you can view the messages it prints in the console.
+
 Once you have selected that, press start to start the engine. before the engine starts it will install required addons, after which it'll shut down again saying FishyQR not found. After that you can, run '/reloadui' command in the game to reload the addons.
 
 After u see the FishyQR addon, start the bot engine, there  you will be greeted with the following options:
@@ -34,7 +38,3 @@ Now, you just have to go into config (gear icon next to start button) select the
 ### DO NOT PANIC
 
 When using player, if you try to use your computer without following the above steps, it'll feel like your mouse is moving on its own. If that happens, just press CTRL+SHIFT+ESC to open task manager, and end the python/fishy processes. That way fishy will be forced to close and it'll stop operating ur mouse/keyboard.
-
-Also, full auto only works best in the first-person mode, I haven't tested it in 3rd person, so I am not sure if it'll work.
-
-It's better if you keep the game in windows mode and keep the fishy GUI visible so that you can view the messages it prints in the console.
