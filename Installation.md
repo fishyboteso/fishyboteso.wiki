@@ -20,7 +20,14 @@ Make sure u have ticked this while installing python.
 - Do not install python from the microsoft store. You have to uninstall it and download it from the official website (link above).
 - After installing python you might have to restart your pc to install fishy on powershell.
 - If nothing happens when you type `python -m fishy`: Make sure python alias in windows settings are disabled.
+
 ![windows-crap](https://user-images.githubusercontent.com/1882648/116825646-70bce500-ab90-11eb-8eef-f0d021101045.png)
+
+# Problems with fishy config:
+- If your Action-key in ESO is not "e" go into fishy config and change it to your in-game settings.
+- If you are playing on fullscreen, go into fishy config and tick the fullscreen option checkbox.
+
+![config](https://user-images.githubusercontent.com/1882648/116825816-25ef9d00-ab91-11eb-9f65-fdd2add39277.png# )
 
 # What to do if fishy still won't work:
 https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work
