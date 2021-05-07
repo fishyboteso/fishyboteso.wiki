@@ -74,3 +74,11 @@ Instead look somewhere else before starting fishy engine.
 Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powershell` and run your command there.
 
 ![powershell](https://user-images.githubusercontent.com/1882648/104855055-c4b9fb80-590a-11eb-8f84-49593df3026b.png)
+
+***
+
+13. Fishy is playing a beeping noise on certain user interaction. If you find this too loud you can reduce fishy volume from your windows mixer.
+Right click the Volume icon and Open Volume Mixer:
+
+![grafik](https://user-images.githubusercontent.com/1882648/117443147-ff868480-af37-11eb-8ed4-96e38761730e.png)
+![grafik](https://user-images.githubusercontent.com/1882648/117443170-090fec80-af38-11eb-8410-985bf02d8c84.png)
