@@ -66,7 +66,7 @@ Instead look somewhere else before starting fishy engine.
 
 11. If fishy is not working sometimes, or some states do not work, or fishy is stopping after the first fish, reset the Chalutier Add-On to defaults.
 
-![Untitled](https://user-images.githubusercontent.com/1882648/116576484-e403f400-a90f-11eb-9b1b-6e5057a9fe50.png)
+![defaultCol](https://user-images.githubusercontent.com/1882648/116576484-e403f400-a90f-11eb-9b1b-6e5057a9fe50.png)
 
 ***
 
@@ -80,13 +80,13 @@ Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powersh
 13. Fishy is playing a beeping noise on certain user interaction. If you find this too loud you can reduce fishy volume from your windows mixer.
 Right click the Volume icon and Open Volume Mixer:
 
-![grafik](https://user-images.githubusercontent.com/1882648/117443147-ff868480-af37-11eb-8ed4-96e38761730e.png)
-![grafik](https://user-images.githubusercontent.com/1882648/117443170-090fec80-af38-11eb-8410-985bf02d8c84.png)
+![winvol1](https://user-images.githubusercontent.com/1882648/117443147-ff868480-af37-11eb-8ed4-96e38761730e.png)
+![winvol2](https://user-images.githubusercontent.com/1882648/117443170-090fec80-af38-11eb-8410-985bf02d8c84.png)
 
 ***
 
 14. If you are using reshader, you will need to disable it in order for fishy to work.
 
-![image](https://user-images.githubusercontent.com/10076396/117539624-21136900-b029-11eb-908a-30128133b0c7.png)
+![reshader](https://user-images.githubusercontent.com/10076396/117539624-21136900-b029-11eb-908a-30128133b0c7.png)
 
 
