@@ -82,3 +82,11 @@ Right click the Volume icon and Open Volume Mixer:
 
 ![grafik](https://user-images.githubusercontent.com/1882648/117443147-ff868480-af37-11eb-8ed4-96e38761730e.png)
 ![grafik](https://user-images.githubusercontent.com/1882648/117443170-090fec80-af38-11eb-8410-985bf02d8c84.png)
+
+***
+
+14. If you are using reshader, you will need to disable it in order for fishy to work.
+
+![image](https://user-images.githubusercontent.com/10076396/117539624-21136900-b029-11eb-908a-30128133b0c7.png)
+
+
