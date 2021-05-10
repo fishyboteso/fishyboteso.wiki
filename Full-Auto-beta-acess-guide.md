@@ -25,17 +25,15 @@ Before you can do anything, you need to calibrate the bot. for that just go to s
 
 Now that calibration is done, you can go into the Test option, to make sure everything is working perfectly, press DOWN to enter test options, in it you can mark a position using the LEFT key and tell the bot to move there using the DOWN key. The bot should move from your current position to the target.
 
-### 3. Recording
+### 3. Recording (Optional)
 
-For the full auto to move from one hole to the next on its own, you will need to record the path yourself. (But don't worry those data files are shareable, so if your friend has recorded a path already, you can use it too)
+For the full auto to move from one hole to the next on its own, you will need a path recording. You don't have to record a path yourself. You can download and use a pre-recorded path from [this forum](https://github.com/fishyboteso/fishyboteso/issues/68). If you do record a new path, please create a post on that forum to share with others.
 
-To start recording, start the bot engine, then press the RIGHT key, then start moving, and when you look over a fishing hole press the LMB key to record the fishing hole. You only have to record the path one way, the bot will automatically loop when you play the path. Once you are done with recording hit the LEFT key again to stop the recording. A popup will open asking you where to save the recording, just give it a directory and press enter. It'll generate a &lt;yourpath&gt;.fishy which you'll use to replay the path.
+To record a path, start the bot engine, then press the RIGHT key, then start moving, and when you look over a fishing hole press the LMB key to record the fishing hole. You only have to record the path one way, the bot will automatically loop when you play the path. Once you are done with recording hit the LEFT key again to stop the recording. A popup will open asking you where to save the recording, just give it a directory and press enter. It'll generate a &lt;yourpath&gt;.fishy which you'll use to replay the path.
 
 ### 4. Player
 
 Now, you just have to go into config (gear icon next to start button) select the &lt;yourpath&gt;.fishy file. Start the engine, go near to where you started recording the path, and then hit the RIGHT key. The bot will automatically start moving around looking for holes, and fishing if it finds one. If you want to stop the bot hit the RIGHT key again, let it finish the action the bot is doing, then press f9 to stop the engine.
-
-You can download and use a pre-recorded path from [this forum](https://github.com/fishyboteso/fishyboteso/issues/68), if you record a new path, create a post on that forum to share with others.
 
 ### DO NOT PANIC
 
