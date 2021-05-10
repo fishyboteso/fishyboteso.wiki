@@ -25,7 +25,7 @@ Before you can do anything, you need to calibrate the bot. for that just go to s
 
 Now that calibration is done, you can go into the Test option, to make sure everything is working perfectly, press DOWN to enter test options, in it you can mark a position using the LEFT key and tell the bot to move there using the DOWN key. The bot should move from your current position to the target.
 
-### 3. Recording (Optional)
+### 3. Recording (optional)
 
 For the full auto to move from one hole to the next on its own, you will need a path recording. You don't have to record a path yourself. You can download and use a pre-recorded path from [this forum](https://github.com/fishyboteso/fishyboteso/issues/68). If you do record a new path, please create a post on that forum to share with others.
 
