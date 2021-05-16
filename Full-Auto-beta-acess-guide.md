@@ -43,7 +43,9 @@ You can upload your recording on [this forum](https://github.com/fishyboteso/fis
 
 If you would like to edit an existing recording to add holes that you missed or weren't available before. Got into config and turn on "Edit" mode. Now stand near a point in the path where you want to start editing from and start the engine. The bot will move to the nearest point on the path, from there record normally as you do. After you recorded the new section, move back to a point on the original path and stop the engine. The bot will again move to the closest point on the original path. The bot will cut out the old section you recorded from and to, with the new section (as per the diagram below), the rest of the recording will still be the same.
 
-If you had uploaded the recording before, you can update it on [the forum](https://github.com/fishyboteso/fishyboteso/issues/68) by editing your and uploading the latest fishy file.
+![TinyTake16-05-2021-06-47-32](https://user-images.githubusercontent.com/10076396/118382474-9d064600-b613-11eb-9816-00ac9dea0ce0.png)
+
+If you had uploaded the recording before, you can update it on [the forum](https://github.com/fishyboteso/fishyboteso/issues/68) by editing your comment and uploading the latest fishy file.
 
 ### 3. Bug Report
 
