@@ -1,3 +1,21 @@
+### 0.4.10
+
+* read chalutier bar colors from ESO
+* beep twice on fishing engine stopped
+* Added !active command which shows current active user count
+* Made fullscreen config automatic in semi fisher
+* Moved hotkey to other process, which should reduce input ghosting
+* Add a 100ms sleep to semifisher loop (Thanks to Ancient123 on github for the PR)
+
+Full Auto Improvements:
+* moved controls to config
+* wait for the game window to be active
+* stop the engine when the game window becomes inactive
+* ask to save or not when recording ends 
+* path editing mode, used to edit the path in between a previous recording
+* pause engine instead of crashing it when QR can't be read in between of recorder and player
+* updated guide wiki accordingly
+
 ### 0.4.9
 
 * fix not sending data when fishing intertupted
