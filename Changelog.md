@@ -1,3 +1,7 @@
+### 0.4.11
+* added fullauto tabout stop toggle in config
+* improved full auto config layout
+
 ### 0.4.10
 
 * read chalutier bar colors from ESO
