@@ -34,7 +34,7 @@ Go into config (⚙ icon next to start button) select the &lt;yourpath&gt;.fishy
 
 ### 1. Recording 
 
-If you would like to record a new path, you can go into config, and change to Recording mode. Start the bot engine, then move around recording the path. Look over a fishing hole press the LMB key to record the fishing hole. You only have to record the path one way, the bot will automatically loop when you play the path. Once you are done with recording stop the bot engine. A popup will open asking if you want to overwrite, save as new or cancel the recording.
+If you would like to record a new path, you can go into config, and change to Recording mode. Start the bot engine, then move around to record the path. Look over a fishing hole press the LMB key to record the fishing hole. You only have to record the path one way, the bot will automatically loop when you play the path. Once you are done with recording stop the bot engine. A popup will open asking if you want to overwrite, save as new or cancel the recording.
 
 You can upload your recording on [this forum](https://github.com/fishyboteso/fishyboteso/issues/68) so that other fishers can use it as well.
 
