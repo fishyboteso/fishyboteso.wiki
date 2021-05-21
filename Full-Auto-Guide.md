@@ -1,4 +1,4 @@
-## Full auto beta is here!!!
+## Full Auto is here!!!
 
 Before we start...
 
