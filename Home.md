@@ -7,6 +7,7 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 * [Not working? Troubleshooting Guide](https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work)
 * [Add-Ons we endorse](https://github.com/fishyboteso/fishyboteso/wiki/Add-Ons-We-Endorse)
 * [Full Auto Setup](https://github.com/fishyboteso/fishyboteso/wiki/Full-Auto-Guide)
+* [Full Auto Recordings](https://github.com/fishyboteso/fishyboteso/issues/68)
 
 ### For devs and python/lua enthusiasts:
 * [How to contribute](https://github.com/fishyboteso/fishyboteso/wiki/How-to-contribute)
