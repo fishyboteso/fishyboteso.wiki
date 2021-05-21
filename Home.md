@@ -4,9 +4,9 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 
 ## Directions:
 * [Installation and Setup](https://github.com/fishyboteso/fishyboteso/wiki/Installation)
-* [Full Auto Setup](https://github.com/fishyboteso/fishyboteso/wiki/Full-Auto-Guide)
-* [Troubleshooting Guide (Doesn't work)](https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work)
+* [Not working? Troubleshooting Guide](https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work)
 * [Add-Ons we endorse](https://github.com/fishyboteso/fishyboteso/wiki/Add-Ons-We-Endorse)
+* [Full Auto Setup](https://github.com/fishyboteso/fishyboteso/wiki/Full-Auto-Guide)
 
 ### For devs and python/lua enthusiasts:
 * [How to contribute](https://github.com/fishyboteso/fishyboteso/wiki/How-to-contribute)
