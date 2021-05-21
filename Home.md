@@ -5,7 +5,6 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 ## Directions:
 * [Installation and Setup](https://github.com/fishyboteso/fishyboteso/wiki/Installation)
 * [Not working? Troubleshooting Guide](https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work)
-* [Add-Ons we endorse](https://github.com/fishyboteso/fishyboteso/wiki/Add-Ons-We-Endorse)
 * [Full Auto Setup](https://github.com/fishyboteso/fishyboteso/wiki/Full-Auto-Guide)
 * [Full Auto Recordings](https://github.com/fishyboteso/fishyboteso/issues/68)
 
@@ -13,3 +12,6 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 * [How to contribute](https://github.com/fishyboteso/fishyboteso/wiki/How-to-contribute)
 * [Interface Addon:Bot](https://github.com/fishyboteso/fishyboteso/wiki/Interface-Addon:Bot)
 * [Changelog](https://github.com/fishyboteso/fishyboteso/wiki/Changelog)
+
+### Misc
+* [Add-Ons we endorse](https://github.com/fishyboteso/fishyboteso/wiki/Add-Ons-We-Endorse)
