@@ -1,3 +1,8 @@
+### 0.5.0
+- removed beta access drm from full auto
+- updated need help link to github wiki
+- give overwrite option only in edit mode for path recordin
+
 ### 0.4.11
 * added fullauto tabout stop toggle in config
 * improved full auto config layout
