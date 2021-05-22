@@ -3,7 +3,6 @@
 Before we start...
 
 - Make sure that semi fisher is working perfectly for you, full auto uses semi fisher for the actual fishing part.
-- If you have logged in via discord in Fishy client (options > login), you would be able to select Full Auto in the engine selection option. If not, contact the owner on the discord server. They will verify your donation and assign you the `beta-access` role.
 - Full auto works best in the first-person mode. So better change the perspective if you are using 3rd person mode.
 - It's better if you keep the game in windows mode and keep the fishy GUI visible so that you can view the messages it prints in the console.
 ---
