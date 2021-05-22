@@ -3,7 +3,7 @@
 This wiki is home for all information regarding the repositorys of [fishyboteso](https://github.com/fishyboteso).
 
 ## Directions:
-* [Installation and Setup](https://github.com/fishyboteso/fishyboteso/wiki/Installation)
+* [Installation, Setup and Update](https://github.com/fishyboteso/fishyboteso/wiki/Installation)
 * [Not working? Troubleshooting Guide](https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work)
 * [Full-Auto Setup Guide](https://github.com/fishyboteso/fishyboteso/wiki/Full-Auto-Guide)
 * [Full-Auto Recordings](https://github.com/fishyboteso/fishyboteso/issues/68)
