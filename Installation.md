@@ -23,11 +23,19 @@ Make sure u have ticked this while installing python.
 
 ![windows-crap](https://user-images.githubusercontent.com/1882648/116825646-70bce500-ab90-11eb-8eef-f0d021101045.png)
 
-# Problems with fishy config:
-- If your Action-key in ESO is not "e" go into fishy config and change it to your in-game settings.
-- If you are playing on fullscreen, go into fishy config and tick the fullscreen option checkbox.
+# How to update?
 
-![config](https://user-images.githubusercontent.com/1882648/116825816-25ef9d00-ab91-11eb-9f65-fdd2add39277.png# )
+- Fishy should ask about update if there is one available
 
-# What to do if fishy still won't work:
+![image](https://user-images.githubusercontent.com/10076396/119210028-c9184000-bac7-11eb-9528-406b551800cc.png)
+
+- If you have pressed `don't ask again` you can update from `Options > Update` to disable it.
+
+![image](https://user-images.githubusercontent.com/10076396/119210077-ff55bf80-bac7-11eb-8c93-883b61d56a87.png)
+
+- If it still doesn't work for you, you can run `python -m pip install fishy --upgrade` in powershell. 
+
+# Not working?:
+
+checkout the troubleshooting guide
 https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work
