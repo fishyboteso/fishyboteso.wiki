@@ -62,9 +62,10 @@ Instead look somewhere else before starting fishy engine.
 **NOW IT AUTOMATICALLY DETECTS FULLSCREEN**
 
 ~10. Fishy is most robust in windowed (fullscreen) mode. Setup both your game and fishy to it if you get an error popup.~
-
+<details>
 ![fullscreen](https://user-images.githubusercontent.com/1882648/105420532-cfdd9600-5c40-11eb-976b-9eb20cd849d6.png)
 ![fishy_config](https://user-images.githubusercontent.com/1882648/105420803-4c707480-5c41-11eb-8bf2-194356492f44.png)
+</details>
 
 ***
 
@@ -101,5 +102,5 @@ Right click the Volume icon and Open Volume Mixer:
 
 ***
 
-17. If you change your action and loot keys in ESO, you will have to change them in fishy, too.
+17. If you change your action and loot keys in ESO, you will have to change them in fishy, too.  
 ![keybinds](https://user-images.githubusercontent.com/1882648/121241790-1bb17480-c89c-11eb-97ce-ee506101c629.png)
