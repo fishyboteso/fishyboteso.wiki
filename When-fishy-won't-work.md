@@ -98,3 +98,8 @@ Right click the Volume icon and Open Volume Mixer:
 
 ![winvol1](https://user-images.githubusercontent.com/1882648/117443147-ff868480-af37-11eb-8ed4-96e38761730e.png)
 ![winvol2](https://user-images.githubusercontent.com/1882648/117443170-090fec80-af38-11eb-8410-985bf02d8c84.png)
+
+***
+
+17. If you change your action and loot keys in ESO, you will have to change them in fishy, too.
+![keybinds](https://user-images.githubusercontent.com/1882648/121241790-1bb17480-c89c-11eb-97ce-ee506101c629.png)
