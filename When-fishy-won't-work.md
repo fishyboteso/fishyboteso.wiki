@@ -104,3 +104,15 @@ Right click the Volume icon and Open Volume Mixer:
 
 17. If you change your action and loot keys in ESO, you will have to change them in fishy, too.  
 ![keybinds](https://user-images.githubusercontent.com/1882648/121241790-1bb17480-c89c-11eb-97ce-ee506101c629.png)
+
+***
+
+## If it is still not working:
+
+* Take a screenshot, while looking at a fishing hole and come to our [discord channel](https://discord.gg/RHAMJY97) for help.
+
+* Capture the pixel values from the game for 10s and share the info:  
+![grafik](https://user-images.githubusercontent.com/1882648/121242972-74cdd800-c89d-11eb-9232-666e9355e2c5.png)  
+_(Start the game, Start fishy, Start the engine (f9), select Check pixelval, tab into the game and fish by hand)_
+
+* Start fishy from command line with `python -u -m fishy` and see if any errors come up and share them with us.
