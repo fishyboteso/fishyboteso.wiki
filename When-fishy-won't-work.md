@@ -72,7 +72,7 @@ Instead look somewhere else before starting fishy engine.
 
 ***
 
-12. Fishy suddenly became slow for no obvious reason and reinstalling does not work? Delete the config file (by default in `C:\Users\<User>\Documents\fishy_config.json`).
+12. Fishy suddenly became slow for no obvious reason and reinstalling does not work? Backup and Delete the config file (by default in `C:\Users\<User>\Documents\fishy_config.json`) Losing the config file might lead to loosing the fishes count in the leaderboards. Make sure you have liked your discord id with fishy by logging in fishy via discord.
 
 ***
 
