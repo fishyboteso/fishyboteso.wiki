@@ -10,4 +10,4 @@ Once you have installed rdwrap,
 - connect to `127.0.0.2` 
 - simply run the game, and start using fishy 😉
 
-Now you can farm for fishes in the background, while you earn your riches
+Now you can farm for fishes, while you earn your riches
