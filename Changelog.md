@@ -1,3 +1,6 @@
+### 0.5.3
+- FishyQR integrated for both semifisher and fullauto
+
 ### 0.5.0
 - removed beta access drm from full auto
 - updated need help link to github wiki
