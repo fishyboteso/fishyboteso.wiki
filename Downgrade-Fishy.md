@@ -1,0 +1,15 @@
+As fishy is in frequent development with no stable/beta release cycle, you may encounter problems with the most recent update of fishy.
+If you want to downgrade fishy to a previous version you can follow this guide.
+Note that we are exclusively supporting python [Python v3.7.3](https://www.python.org/downloads/release/python-373/) for all versions since 2019.
+
+1. Open a command line from windows start menu or by pressing Ctrl+R and confirming "cmd" command.
+2. Check your current fishy version by executing: **pip show fishy**
+3. Backup your configs (by default located in **C:\Users\< USERNAME >\Documents\fishy_config.json**
+3. Uninstall fishy by executing: **pip uninstall fishy**
+4. repeat step 3 until it says "WARNING: Skipping fishy as it is not installed."  
+(Multiple versions of fishy might be installed. Uninstalling will just uninstall the latest version with each execution. Repeating step 3. will ensure that you have a clean install)
+5. Install an older version of fishy by executing: **pip install -Iv fishy==0.5.2**
+Substitute the correct version as needed. You can find the release versions on [pypi](https://pypi.org/project/fishy/#history).
+8. Now, when starting fishy, pay attention not to update fishy to the most recent version.
+
+Note that you can execute **pip** by writing **python -m pip** instead, if python is installed correctly but pip is not known.
