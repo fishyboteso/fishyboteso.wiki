@@ -8,6 +8,8 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 * [Full-Auto Setup Guide](https://github.com/fishyboteso/fishyboteso/wiki/Full-Auto-Guide)
 * [Full-Auto Recordings](https://github.com/fishyboteso/fishyboteso/issues/68)
 * [Run ESO+fishy in background](https://github.com/fishyboteso/fishyboteso/wiki/Run-fishy-in-background)
+* [Downgrade fishy](https://github.com/fishyboteso/fishyboteso/wiki/Downgrade-Fishy)
+
 
 ### For devs and python/lua enthusiasts:
 * [How to contribute](https://github.com/fishyboteso/fishyboteso/wiki/How-to-contribute)
