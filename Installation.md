@@ -35,7 +35,12 @@ Make sure u have ticked this while installing python.
 
 - If it still doesn't work for you, you can run `python -m pip install fishy --upgrade` in powershell. 
 
-# Not working?:
+# How to uninstall?
+1. In a terminal execute: `python -m pip uninstall fishy`
+2. Repeat step 1 until it says "WARNING: Skipping fishy as it is not installed."
+3. Delete configs, usually in "C:\Users\< username >\Documents\fishy_config.json"
+4. Optionally remove python with system settings.
 
+# Not working?:
 checkout the troubleshooting guide
 https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work
