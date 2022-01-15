@@ -39,7 +39,8 @@ Make sure u have ticked this while installing python.
 1. In a terminal execute: `python -m pip uninstall fishy`
 2. Repeat step 1 until it says "WARNING: Skipping fishy as it is not installed."
 3. Delete configs, usually in "C:\Users\< username >\Documents\fishy_config.json"
-4. Optionally remove python with system settings.
+4. Remove FishyQR from your game addon folder, usually in "C:\Users\< username >\Documents\Elder Scrolls Online\live\AddOns"
+5. Optionally remove python with system settings.
 
 # Not working?:
 checkout the troubleshooting guide
