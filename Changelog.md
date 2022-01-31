@@ -1,3 +1,15 @@
+### 0.5.6
+- fishy will work even if the game is not on primary display
+- updated readme
+
+### 0.5.5
+- added an option to disable the feature to look for holes in vertical direction. Look for hole can now be disabled from fullauto config menu
+
+### 0.5.4
+- fixed get_coords() tuple overflow issue, now full auto fishy should work as expected
+- improved hole check in full auto fishing, should fix hole detection.
+- improved message when FishyQR is not found
+
 ### 0.5.3
 - FishyQR integrated for both semifisher and fullauto
 
