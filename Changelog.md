@@ -1,3 +1,17 @@
+### 0.5.7
+Features added:
+- splash screen now waits for fishy to start
+- update popup now shows after fishy starts
+- debug mode shows more logs now
+
+Features removed:
+- prompt before quitting fishy when any engine is running
+- debug > restart option
+- removed double beep on turnoff
+- hide "update" option in file menu if "dont ask" option is not checked in update popup
+
+---
+
 ### 0.5.6
 - fishy will work even if the game is not on primary display
 - updated readme
