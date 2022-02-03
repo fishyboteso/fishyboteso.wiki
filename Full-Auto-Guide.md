@@ -25,6 +25,8 @@ For the full auto to move from one hole to the next on its own, you will need a 
 
 Go into config (⚙ icon next to start button) select the &lt;yourpath&gt;.fishy file. Go near to any point in the recorded path, and then start the engine. The bot will automatically start moving around looking for holes, and fishing if it finds one. If you want to stop the bot hit the f9 key, let it finish the action the bot is doing. That's it, you can now use full-auto fisher to 24x7 AFK farm all the fishes you'll ever need.
 
+TIP: If you just want to test a recording, to skip a hole, you can simply block and look away from the hole.
+
 ---
 
 &nbsp;
