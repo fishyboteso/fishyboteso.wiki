@@ -10,8 +10,6 @@ Features removed:
 - removed double beep on turnoff
 - hide "update" option in file menu if "dont ask" option is not checked in update popup
 
----
-
 ### 0.5.6
 - fishy will work even if the game is not on primary display
 - updated readme
