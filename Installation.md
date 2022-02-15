@@ -17,11 +17,7 @@ Make sure u have ticked this while installing python.
 ### 6) Look at a fishing hole
 
 # Installation Problems:  
-- Do not install python from the microsoft store. You have to uninstall it and download it from the official website (link above).
-- After installing python you might have to restart your pc to install fishy on powershell.
-- If nothing happens when you type `python -m fishy`: Make sure python alias in windows settings are disabled.
-
-![windows-crap](https://user-images.githubusercontent.com/1882648/116825646-70bce500-ab90-11eb-8eef-f0d021101045.png)
+- Refer [Troubleshooting guide](https://github.com/fishyboteso/fishyboteso/wiki/When-fishy-won't-work)
 
 # How to update?
 
