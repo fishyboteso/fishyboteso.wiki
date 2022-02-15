@@ -1,6 +1,12 @@
-## Not Installing
+1. Do not install python from the microsoft store. You have to uninstall it and download it from the link provided on Installation guide.
+- After installing python you might have to restart your pc to install fishy on powershell.
+- If nothing happens when you type `python -m fishy`: Make sure python alias in windows settings are disabled.
 
-1. You want to install something with pip but it says `SyntaxError: invalid Syntax`? 
+![windows-crap](https://user-images.githubusercontent.com/1882648/116825646-70bce500-ab90-11eb-8eef-f0d021101045.png)
+
+---
+
+2. You want to install something with pip but it says `SyntaxError: invalid Syntax`? 
 
 ![15-02-2022-06-33-02](https://user-images.githubusercontent.com/10076396/154067448-30eb107f-5428-4616-b0d4-feb58d98b6d9.png)
 
@@ -11,7 +17,7 @@ Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powersh
 
 ---
 
-2. When you see a long error message after installing fishy ending with either of following error message:
+3. When you see a long error message after installing fishy ending with either of following error message:
 
 #### Error 1.
 ```
