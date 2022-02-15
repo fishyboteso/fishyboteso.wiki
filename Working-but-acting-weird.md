@@ -1,5 +1,3 @@
-### Working but acting weird
-
 1. You have been logged into discord notifications **and** fishy will not start fishing, repeatedly prints "Hole depleted", "Fishing interrupted" and/or gives an error popup to have a look at #read-me-first? Try to logout, restart fishy and login again.
 
 ***
