@@ -1,0 +1,41 @@
+## Not Installing
+
+1. You want to install something with pip but it says `SyntaxError: invalid Syntax`? 
+
+![15-02-2022-06-33-02](https://user-images.githubusercontent.com/10076396/154067448-30eb107f-5428-4616-b0d4-feb58d98b6d9.png)
+
+You are in python console.
+Instead open the Command Line by typing: `ctrl+r` and entering `cmd` or `powershell` and run your command there.
+
+![powershell](https://user-images.githubusercontent.com/1882648/104855055-c4b9fb80-590a-11eb-8f84-49593df3026b.png)
+
+---
+
+2. When you see a long error message after installing fishy ending with either of following error message:
+
+#### Error 1.
+```
+  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\ctypes\__init__.py", line 356, in __init__ 
+    self._handle = _dlopen(self._name, mode)`  
+OSError: [WinError 126] The specified module could not be found
+```
+You might have to install the Microsoft Visual C runtime DLL for pyzbar.  
+You can get this from https://www.microsoft.com/en-US/download/details.aspx?id=40784
+
+#### Error 2.
+```
+  File "C:\Users\coolq\OneDrive\Projects\Python\venv\lib\site-packages\d3dshot\dll\dxgi.py", line 189, in initialize_dxgi_factory
+    create_factory_func(IDXGIFactory1._iid_, ctypes.byref(handle))
+OSError: exception: access violation writing 0x4DBAF26F
+```
+You have installed 32bit version of python instead of 64bit, use the recommended version of python from [Installation Guide](https://github.com/fishyboteso/fishyboteso/wiki/Installation)
+
+#### Error 3.
+```
+  File "C:\Python310\lib\tkinter\__inter__.py", line 372, in __init__
+    self._root = master._root()
+AttributeError: `int` object has no attribute '_root'
+```
+You have installed incorrect version of python, use the recommended version of python from [Installation Guide](https://github.com/fishyboteso/fishyboteso/wiki/Installation)
+
+***
