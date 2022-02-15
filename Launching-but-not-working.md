@@ -1,5 +1,3 @@
-### Launching but not working
-
 1. Try running the bot as admin.
 - Either right click the Shortcut and select "Run as administrator"
 - Or right click the windows logo in your task bar and select Windows PowerShell (Admin) and execute `python -m fishy`
