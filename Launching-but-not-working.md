@@ -14,3 +14,11 @@ Instead look somewhere else before starting fishy engine.
 
 ***
 
+4. If you see this message `FishyQR not found, try to drag it around and try again`.
+
+- If you **don't see FishyQR** addon installed, fishy wasn't able to install it for some reason, you could manually install these addons which are required for fishy to run
+[FishyQR](https://discord.com/channels/430649963597266945/557122745931005967/942940909455179816)
+[LibAddonMenu](https://discord.com/channels/430649963597266945/557122745931005967/942941251496464425)
+[LibGPS](https://discord.com/channels/430649963597266945/557122745931005967/942941312460652544)
+
+- If you are able to **see FishyQR** but still getting the error, try to move the FishyQR addon around (by dragging it) and trying to run Fishy again, keep doing this until it detects it. When it does, leave it there. If it doesn't detect the addon anywhere, try increasing its size from ingame addon menu.
