@@ -1,4 +1,4 @@
-# How to install test branch?
+## How to install test branch?
 - Backup your fishy config file from `Documents` folder
 - Uninstall current version of fishy by running this command `pip uninstall fishy`
 - Install [Git](https://git-scm.com/downloads)
