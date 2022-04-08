@@ -13,6 +13,6 @@
 - If you have used the test server, replace the fishy config with the one you have backed up
 - `pip install fishy` to go back to the release version of fishy
 
-# Note
-- Test server is a bit slow on first launch, so fishy might take some more time to load, and might even crash sometimes. To click this wake the test server by visiting [this link](https://fishyeso-test.herokuapp.com/)
-- Fishy config is overridden when test server is connected after using release branch, so better back up the config file first.
+## Note
+- Test server is a bit slow on first launch, so fishy might take some more time to load, and might even crash sometimes. To avoid this wake the test server by visiting [this link](https://fishyeso-test.herokuapp.com/) before launching fishy
+- Config is overridden when test server is connected after using release branch, so better back up the config file first.
