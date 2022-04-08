@@ -5,7 +5,7 @@
 - Goto [here](https://github.com/fishyboteso/fishyboteso/branches) and click on the branch you want to test (if you don't know which one, ask the dev)
 ![image](https://user-images.githubusercontent.com/10076396/162525865-f474cc98-3fc3-4464-9b6b-2014041abed6.png)
 - Click on 1 then copy the link 2 as shown in the picture above
-- Run the command `pip install git+<copied-link>` and replace <copied-link> with the link you copied
+- Run the command `pip install git+<copied-link>` and replace `<copied-link>` with the link you copied
 - (OPTIONAL) To connect to test server use the following command `python -m fishy --test-server`
 
 ## How to go back to release version?
