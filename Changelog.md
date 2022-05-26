@@ -1,3 +1,9 @@
+### 0.5.11
+- FishyQR detection improvement (using cv2 instead of manual blob detection)
+- removed pyzbar from dependencies
+
+***
+
 ### 0.5.7
 Features added:
 - splash screen now waits for fishy to start
