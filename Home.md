@@ -18,7 +18,7 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 * [How to test?](https://github.com/fishyboteso/fishyboteso/wiki/How-to-test%3F)
 * [Interface Addon:Bot](https://github.com/fishyboteso/fishyboteso/wiki/Interface-Addon:Bot)
 * [Changelog](https://github.com/fishyboteso/fishyboteso/wiki/Changelog)
-* [Project Documentation](https://github.com/fishyboteso/fishyboteso/wiki/Project-Documentation) (WIP)
+* [Project Docs](https://github.com/fishyboteso/fishyboteso/wiki/Project-Documentation) (WIP)
 
 ## Misc
 * [Add-Ons we endorse](https://github.com/fishyboteso/fishyboteso/wiki/Add-Ons-We-Endorse)
