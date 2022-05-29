@@ -7,6 +7,13 @@
 
 ***
 
+### 0.5.8
+- Add key bind option to toggle FishyQR in ESO key bind menu
+- Add option to the mod menu to start FishyQR in enabled/disabled state
+- Update chalutier engine in FishyQR
+- Increase update time in FishyQR (for it to consume less resources)
+- Increased ESO API version in FishyQR
+
 ### 0.5.7
 Features added:
 - splash screen now waits for fishy to start
