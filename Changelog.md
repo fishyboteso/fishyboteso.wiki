@@ -7,6 +7,9 @@
 
 ***
 
+### 0.5.9
+- fix for online features for new users [(new id was being generated but the client didn't save the id which caused )](https://github.com/fishyboteso/fishyboteso/pull/39)
+
 ### 0.5.8
 - Add key bind option to toggle FishyQR in ESO key bind menu
 - Add option to the mod menu to start FishyQR in enabled/disabled state
