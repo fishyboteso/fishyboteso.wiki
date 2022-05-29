@@ -1,4 +1,7 @@
 ### 0.5.11
+- hotfix: fixed negative number for parsing qr code
+
+### 0.5.11
 - FishyQR detection improvement (using cv2 instead of manual blob detection)
 - removed pyzbar from dependencies
 
