@@ -1,4 +1,4 @@
-### 0.5.11
+### 0.5.12
 - hotfix: fixed negative number for parsing qr code
 
 ### 0.5.11
