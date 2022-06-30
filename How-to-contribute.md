@@ -7,6 +7,10 @@ There are several ways you can help the development of fishy:
 ***
 
 ### Developing for fishy
+
+Run `pip install -r requirements.txt`
+Run `python fishy/__main__.py --test-server`
+
 To develop features or fixes for fishy you can fork and clone these repositories.
 In order to test your code locally you should install it with pip. Other versions of fishy may be uninstalled first.
 Install the local git repository via pip, in your CLI go to the root of the repository directory and execute:
@@ -22,10 +26,6 @@ Please use verbose commit messages and explain your PRs as objectively as you ca
 Executing a development branch is best done using the test-server aka backend by adding the flag `--test-server`:
 
 `python -m fishy --test-server`
-
-OR
-
-You can simply run `python fishy/__main__.py --test-server`
 
 ***
 
