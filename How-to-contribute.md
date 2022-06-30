@@ -23,6 +23,10 @@ Executing a development branch is best done using the test-server aka backend by
 
 `python -m fishy --test-server`
 
+OR
+
+You can simply run `python fishy/__main__.py --test-server`
+
 ***
 
 ### Developing Add-Ons
