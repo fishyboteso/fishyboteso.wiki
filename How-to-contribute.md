@@ -8,8 +8,11 @@ There are several ways you can help the development of fishy:
 
 ### Developing for fishy
 
-Run `pip install -r requirements.txt`
-Run `python fishy/__main__.py --test-server`
+Run `pip install -r requirements.txt` to install dependencies
+
+and then run `python fishy/__main__.py --test-server` to run the bot
+
+OR
 
 To develop features or fixes for fishy you can fork and clone these repositories.
 In order to test your code locally you should install it with pip. Other versions of fishy may be uninstalled first.
