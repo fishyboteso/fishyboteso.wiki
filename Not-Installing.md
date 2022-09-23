@@ -47,16 +47,19 @@ You have installed incorrect version of python, use the recommended version of p
 #### Error 4.
 ```
 ERROR - Traceback (most recent call last):
-  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\semifisher\engine.py", line 51, in run
+  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\semifisher\engine.py", line 43, in run
     self._engine_loop()
-  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\semifisher\engine.py", line 62, in _engine_loop
-    capture = self.window.processed_image(func=image_pre_process)
+  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\semifisher\engine.py", line 55, in _engine_loop
+    self.values = qr_detection.get_values(self.window)
+  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\common\qr_detection.py", line 25, in get_values
+    img = window.processed_image(func=_image_pre_process)
   File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\common\window.py", line 87, in processed_image
     return func(img)
-  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\common\qr_detection.py", line 15, in image_pre_process
+  File "C:\Users\<username>\AppData\Local\Programs\Python\Python37\lib\site-packages\fishy\engine\common\qr_detection.py", line 42, in _image_pre_process
     img = cv2.resize(img, dim, interpolation=cv2.INTER_AREA)
-cv2.error: OpenCV(4.5.2) C:\Users\<username>\AppData\Local\Temp\pip-req-build-t9hleyt8\opencv\modules\imgproc\src\resize.cpp:4051: error: (-215:Assertion failed) !ssize.empty() in function 'cv::resize'
+cv2.error: OpenCV(4.5.2) C:\Users\runneradmin\AppData\Local\Temp\pip-req-build-t9hleyt8\opencv\modules\imgproc\src\resize.cpp:4051: error: (-215:Assertion failed) !ssize.empty() in function 'cv::resize'
 ```
-Try fixing the Graphicscard source for fishy: https://github.com/SerpentAI/D3DShot/wiki/Installation-Note:-Laptops
+Try fixing the Graphicscard source for python:
+https://github.com/SerpentAI/D3DShot/wiki/Installation-Note:-Laptops
 
 ***
