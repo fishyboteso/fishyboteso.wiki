@@ -2,7 +2,7 @@ This page is meant to contain architecture level documentation and other explana
 
 ### Diagrams
 
-- [Miro Board](https://miro.com/app/board/uXjVPv_4x1k=/?share_link_id=74332802118)
+- [Architecture Diagram](https://miro.com/app/board/uXjVPv_4x1k=/?share_link_id=74332802118)
 
 ### Notes
 
