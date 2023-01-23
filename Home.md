@@ -15,7 +15,7 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 
 ## For devs and python/lua enthusiasts:
 * [How to contribute](https://github.com/fishyboteso/fishyboteso/wiki/How-to-contribute)
-* [How to Develop?](https://github.com/fishyboteso/fishyboteso/wiki/Project-Documentation) (WIP)
+* [How to Develop?](https://github.com/fishyboteso/fishyboteso/wiki/How-to-Develop%3F)
 * [How to test?](https://github.com/fishyboteso/fishyboteso/wiki/How-to-test%3F)
 * [Interface Addon:Bot](https://github.com/fishyboteso/fishyboteso/wiki/Interface-Addon:Bot)
 * [Changelog](https://github.com/fishyboteso/fishyboteso/wiki/Changelog)
