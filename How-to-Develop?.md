@@ -61,6 +61,6 @@ Executing a development branch is best done using the test-server aka backend by
 
 Apart from studying the code itself, below are some resources you can use to learn about how fishyeso works
 
-- [Architecture Diagram](https://user-images.githubusercontent.com/10076396/215355262-c2b9357f-023c-4bf2-af86-67e8cd6323fa.png), explains how different systems and modules connect to each other to combine into a solution
+- [Architecture Diagram](https://user-images.githubusercontent.com/10076396/215355262-c2b9357f-023c-4bf2-af86-67e8cd6323fa.png), explains how different systems and modules connect to each other to combine into a solution ([board](https://miro.com/app/board/uXjVPv_4x1k=/))
 
 
