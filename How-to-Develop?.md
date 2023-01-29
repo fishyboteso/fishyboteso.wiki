@@ -56,6 +56,7 @@ Executing a development branch is best done using the test-server aka backend by
 - don't forget to mention the issue you are intending to solve in the pr, and explain what the changes are in details
 - you can let any of the devs know on discord to review the pr
 - after the review and the requested changes are done, the pr will be merged, and the next fishyeso update will contain your change
+- **TLDR;** fork > pr > review > merge
 
 ### Resources
 
