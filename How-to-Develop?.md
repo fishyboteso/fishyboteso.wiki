@@ -1,6 +1,7 @@
 To develop features or fixes for fishy you can fork and clone these repositories.
 In order to test your code locally you can:
 
+## Setup Guide
 
 ### Option 1 (RECOMMENDED):
 If you are using **pycharms**, you can run `__main__.py` script with `--text-server` argument
@@ -31,6 +32,8 @@ Executing a development branch is best done using the test-server aka backend by
 `python -m fishy --test-server`
 
 ---
+
+## Resources
 
 ### Diagrams
 
