@@ -1,7 +1,7 @@
 Either watch the installation guide (Recommended: https://youtu.be/f2A-tRLI3tc) or follow the steps given below
 
 # Installation
-### 1) Install python 3.7+ (Recommended: https://www.python.org/ftp/python/3.7.3/python-3.7.3-amd64.exe)  
+### 1) Install Python (Recommended: https://www.python.org/downloads/)  
 Make sure u have ticked this while installing python.
  
 ![0001_add_Python_to_Path](https://user-images.githubusercontent.com/1882648/116825344-3868d700-ab8f-11eb-81e3-5d897565033c.png)
