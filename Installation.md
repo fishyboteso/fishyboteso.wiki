@@ -1,4 +1,6 @@
-Either watch the installation guide (Recommended: https://youtu.be/f2A-tRLI3tc) or follow the steps given below
+~Either watch the installation guide (Recommended: https://youtu.be/f2A-tRLI3tc) or follow the steps given below~ 
+
+video guide is outdated, please follow the steps below
 
 # Installation
 ### 1) Install Python (Recommended: https://www.python.org/downloads/)  
