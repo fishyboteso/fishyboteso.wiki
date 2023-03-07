@@ -21,4 +21,9 @@ Instead look somewhere else before starting fishy engine.
 [LibAddonMenu](https://discord.com/channels/430649963597266945/557122745931005967/942941251496464425)
 [LibGPS](https://discord.com/channels/430649963597266945/557122745931005967/942941312460652544)
 
-- If you are able to **see FishyQR** but still getting the error, try to move the FishyQR addon around (by dragging it) and trying to run Fishy again, keep doing this until it detects it. When it does, leave it there. If it doesn't detect the addon anywhere, try increasing its size from ingame addon menu.
+- If you are able to **see FishyQR** but still getting the error, try these solutions
+  - move the FishyQR addon around (by dragging it) and trying to run Fishy again, keep doing this until it detects it. When it does, leave it there. If it doesn't detect the addon anywhere, try increasing its size from ingame addon menu.
+  - change Screenshot Lib from `Debug > Screenshot Lib` to a different one (some screenshot lib doesn't work for some users)
+
+![image](https://user-images.githubusercontent.com/10076396/223401721-c017b693-4249-4b0a-81dd-6dbdbee8d797.png)
+
