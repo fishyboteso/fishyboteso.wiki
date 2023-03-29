@@ -11,4 +11,5 @@ These Add-Ons are installed automatically by fishy as needed.
 * [Votan's Fisherman](https://www.esoui.com/downloads/info918-VotansFisherman.html) tracks the catched fish at a fishing hole
 * [Rare Fish Tracker](https://www.esoui.com/downloads/info665-RareFishTracker.html) adds an overlay for rare fishes you can/did catch in a zone
 * [Bait Counter](https://www.esoui.com/downloads/info538-BaitCounter.html) shows a counter of how much of the equipped bait is left in your bag
+* [Tetris for Fishing](https://www.esoui.com/downloads/info3314-TetrisforFishing.html) Play Tetris while you are playing a fishing-minigame while you are playing Elderscrolls Online!
 
