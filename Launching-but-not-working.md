@@ -34,3 +34,7 @@ Instead look somewhere else before starting fishy engine.
 ***
 
 6. If you have a multi-monitor setup, try 5th point first, if that didn't help then try moving the game window to the primary monitor and then try again. Fishy should be able to find the game in either of the monitors, but sometimes it doesn't work, not sure why.
+
+***
+
+7. If you playing the game in fullscreen, try it in windowed mode. Again, it should but sometimes it doesn't for some reason.
