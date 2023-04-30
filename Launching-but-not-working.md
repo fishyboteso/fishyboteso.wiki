@@ -27,3 +27,10 @@ Instead look somewhere else before starting fishy engine.
 
 ![image](https://user-images.githubusercontent.com/10076396/223401721-c017b693-4249-4b0a-81dd-6dbdbee8d797.png)
 
+***
+
+5. If you have alot of other windows open, try closing everything except for fishy and the game and try again. Fishy looks for the window with the name "Elder Scrolls Online" in it, if you have any other window with this name it could conflict with the game.
+
+***
+
+6. If you have a multi-monitor setup, try 5th point first, if that didn't help then try moving the game window to the primary monitor and then try again. Fishy should be able to find the game in either of the monitors, but sometimes it doesn't work, not sure why.
