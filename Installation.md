@@ -2,7 +2,8 @@
 ### 1) Install [Python](https://www.python.org/downloads/)
 Make sure u have ticked this while installing python.
  
-![0001_add_Python_to_Path](https://user-images.githubusercontent.com/1882648/116825344-3868d700-ab8f-11eb-81e3-5d897565033c.png)
+![firefox_7k8Bghlz8Z](https://github.com/fishyboteso/fishyboteso/assets/10076396/80b17e8f-7ec4-409c-b156-a5f0b38a7cef)
+
 ### 2) Open Powershell 
 - Either press Win+R, then enter `powershell` and confirm
 - Or right click you windows logo in task bar and select `Windows Powershell`
