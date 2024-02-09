@@ -7,5 +7,6 @@
 
 ### If it is still not working:
 
-* Take a screenshot, while looking at a fishing hole and come to our [discord channel](https://discord.gg/RHAMJY97) for help.
-If none of these work, send a screen-recording of the bot and the game when the issue occurs on our [discord channel](https://discord.gg/RHAMJY97) so that we can troubleshoot. Five seconds before and after the problem should be enough for your video.
+* Check #help channel on our discord server, and search for the issue you are having
+
+* If you still don't find a solution there, send a screen-recording of the bot and the game when the issue occurs on our [discord channel](https://discord.gg/RHAMJY97) so that we can troubleshoot. Five seconds before and after the problem should be enough for your video.
