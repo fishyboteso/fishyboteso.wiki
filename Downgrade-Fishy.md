@@ -5,7 +5,7 @@ If you want to downgrade fishy to a previous version follow this guide.
 ! Note that you can execute **pip** or **python -m pip** instead, if python is installed correctly.
 
 1. Open a command line from windows start menu or by pressing Ctrl+R and confirming "cmd".
-2. Check your current fishy version by executing: **pip show fishy**
+2. Check your current fishy version by executing: **python -m pip show fishy**
 3. Backup your configs (by default located in **C:\Users\\< USERNAME >\Documents\fishy_config.json**)
 3. Uninstall fishy by executing: **python -m pip uninstall fishy**
 4. repeat last step until it says "WARNING: Skipping fishy as it is not installed."  
