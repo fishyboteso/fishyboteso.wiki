@@ -10,7 +10,7 @@ If you want to downgrade fishy to a previous version follow this guide.
 3. Uninstall fishy by executing: **pip uninstall fishy**
 4. repeat last step until it says "WARNING: Skipping fishy as it is not installed."  
 (Multiple versions of fishy might be installed. Each uninstalling will just uninstall the latest installed version. Repeating the last step. will ensure that you have a clean install in the end)
-5. Install an older version of fishy by executing: **pip install -Iv fishy==0.5.2**  
+5. Install an older version of fishy by executing: **pip install -Iv fishy==0.5.22**  
 Substitute the correct version as needed. You can find the release versions on [pypi](https://pypi.org/project/fishy/#history).
 8. Now, when starting fishy, pay attention not to update fishy to the most recent version.
 9. Substitute the new config with your backup.
