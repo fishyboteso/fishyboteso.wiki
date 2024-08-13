@@ -24,3 +24,4 @@ This wiki is home for all information regarding the repositorys of [fishyboteso]
 * [Add-Ons we endorse](https://github.com/fishyboteso/fishyboteso/wiki/Add-Ons-We-Endorse)
 * [Run eso/fishy in background](https://github.com/fishyboteso/fishyboteso/wiki/Run-fishy-in-background)
 * [Video Playlist](https://www.youtube.com/playlist?list=PLdeajH45r2EI85JTVkxoOtfDk2sTL8581)
+* [Archived Versions](https://1drv.ms/f/s!Aj0862zYCr_-guYem7aTSzGx7FsHcA?e=ejPO52)
